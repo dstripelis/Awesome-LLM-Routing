@@ -76,14 +76,14 @@ Below, we provide a curated list of research papers and studies discussing LLM r
 ## Other Open Source Projects
 | Name | Description | GitHub Repo |
 |------|-------------|-------------|
-| [LLM-PQR](https://github.com/Amazed-Labs/llm-pqr) | Provider-neutral model selection CLI using measured quality, reliability, latency, cost, capabilities, and hard privacy constraints. | [GitHub](https://github.com/Amazed-Labs/llm-pqr) |
+| [AgentCompass](https://github.com/akiiwa-games/AgentCompass) | Task-level coding-agent router that scores task profiles and allocates models and efforts across multi-provider subscriptions using live quota windows and PreToolUse launch gates. | [GitHub](https://github.com/akiiwa-games/AgentCompass) |
 | [Bifrost](https://github.com/maximhq/bifrost) | Go-native, OpenAI-compatible gateway with multi-provider routing, load balancing, and automatic failover. | [GitHub](https://github.com/maximhq/bifrost) |
-| [rust-norion](https://github.com/yanghao1143/rust-norion) | Rust-based inference control layer prototype focused on adaptive routing, memory, reflection, device/backend adaptation, benchmark gates, and auditable self-evolution workflows. | [GitHub](https://github.com/yanghao1143/rust-norion) |
+| [Free LLM API Hub](https://freellmapihub.com/) | Open dataset (MIT) of free tiers and trial credits across LLM API providers, each entry dated and sourced, with a no-auth JSON API for choosing providers by free-tier limits. | [GitHub](https://github.com/pacocartones/free-llm-api-hub) |
+| [LLM-PQR](https://github.com/Amazed-Labs/llm-pqr) | Provider-neutral model selection CLI using measured quality, reliability, latency, cost, capabilities, and hard privacy constraints. | [GitHub](https://github.com/Amazed-Labs/llm-pqr) |
 | [ORBIT](https://github.com/LAMDA-Model-Reuse/ORBIT) | Standardized LLM routing research and budget-aware evaluation toolbox with a common interface for routers and benchmarks. | [GitHub](https://github.com/LAMDA-Model-Reuse/ORBIT) |
 | [RouteFM](https://lamda-model-reuse.github.io/RouteFM/) | Pretrained, identity-free router that adapts to new candidate pools through behavioral context without retraining. | [GitHub](https://github.com/LAMDA-Model-Reuse/RouteFM) |
 | [RouteJudge](https://routejudge.cn/) | Public platform for reproducible, preference-aware pairwise evaluation of LLM routing systems. | [GitHub](https://github.com/LAMDA-Model-Reuse/ORBIT) |
-| [AgentCompass](https://github.com/akiiwa-games/AgentCompass) | Task-level coding-agent router that scores task profiles and allocates models and efforts across multi-provider subscriptions using live quota windows and PreToolUse launch gates. | [GitHub](https://github.com/akiiwa-games/AgentCompass) |
-| [Free LLM API Hub](https://freellmapihub.com/) | Open dataset (MIT) of free tiers and trial credits across LLM API providers, each entry dated and sourced, with a no-auth JSON API for choosing providers by free-tier limits. | [GitHub](https://github.com/pacocartones/free-llm-api-hub) |
+| [rust-norion](https://github.com/yanghao1143/rust-norion) | Rust-based inference control layer prototype focused on adaptive routing, memory, reflection, device/backend adaptation, benchmark gates, and auditable self-evolution workflows. | [GitHub](https://github.com/yanghao1143/rust-norion) |
 
 
 ## Other Awesome Repos
