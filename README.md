@@ -73,6 +73,7 @@ Below, we provide a curated list of research papers and studies discussing LLM r
 | [Unify](https://unify.ai/)                 | [Platform](https://console.unify.ai/routers)                     | [Docs](https://unify.ai/docs)                                                          | [GitHub](https://github.com/unifyai/unify)                    |
 | [Weave](https://weaveos.com/) | [Weave Router](https://weaveos.com/products/router) | [Quickstart](https://weaveos.com/router/quickstart) | [GitHub](https://github.com/weave-os/router) |
 | [XiuRouter](https://router.xiu.ai/)        | [Platform](https://router.xiu.ai/)                               | [Docs](https://docs.xiu.ai/router/)                                                    |                                                               |
+| [ReMynd](https://remyndai.com) | macOS | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - |
 
 ## Other Open Source Projects
 | Name | Description | GitHub Repo |
