@@ -87,6 +87,7 @@ Below, we provide a curated list of research papers and studies discussing LLM r
 | [RouteJudge](https://routejudge.cn/) | Public platform for reproducible, preference-aware pairwise evaluation of LLM routing systems. | [GitHub](https://github.com/LAMDA-Model-Reuse/ORBIT) |
 | [router-core](https://github.com/BlockRunAI/router-core) | Constraint-first LLM routing library (TypeScript): hard requirements such as tool calling, vision and context length filter models before the rest are ranked on task fit, cost, speed and reliability; local, deterministic, sub-millisecond, no inference call. | [GitHub](https://github.com/BlockRunAI/router-core) |
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | Rust-based inference control layer prototype focused on adaptive routing, memory, reflection, device/backend adaptation, benchmark gates, and auditable self-evolution workflows. | [GitHub](https://github.com/yanghao1143/rust-norion) |
+| [SealedIn](https://sealedin.ai/) | Intel TDX privacy gateway with explicit model selection and ordered upstream failover, powering no-registration access to uncensored models and abliterated routes. | [GitHub](https://github.com/sealedin/gateway) |
 
 
 ## Other Awesome Repos
